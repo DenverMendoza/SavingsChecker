@@ -1,0 +1,23 @@
+{
+  "name": "expensetracker",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DenverMendoza/SavingsChecker.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/DenverMendoza/SavingsChecker/issues"
+  },
+  "homepage": "https://github.com/DenverMendoza/SavingsChecker#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
